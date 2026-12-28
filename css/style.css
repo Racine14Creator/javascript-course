@@ -9,10 +9,65 @@ body {
 }
 
 #div {
-    display: none;
+    /* display: none; */
     margin: 50px auto;
     padding: 30px;
     width: 550px;
     background-color: #000;
+    color: #fff;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    color: red;
+    font-weight: 600;
+    font-size: 14px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.group {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.group input {
+    outline: none;
+    width: 100%;
+    padding: 20px 30px;
+    border: none;
+    border-radius: 5px;
+
+    font-size: 18px;
+}
+
+.btn {
+    border: none;
+    outline: none;
+    background: #fff;
+    color: #000;
+    padding: 20px 50px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #03459b;
     color: #fff;
 }

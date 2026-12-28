@@ -12,7 +12,7 @@
     <h1>Welcome to JS Course</h1>
     <p id="demo">This is the demo paragraph.</p>
 
-    <button class="" id="button">Click Me!</button>
+    <button class="" id="button">Add student</button>
 
     <!-- Declaration of variables -->
 
@@ -23,13 +23,34 @@
     <!-- Keyword of JavaScript -->
 
     <div id="div" class="">
-        <h2 class="">Div</h2>
-        <p>
-            lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet
-            consectetur adipisicing elit. Quisquam, quod.
-        </p>
+        <div class="header">
+            <h2 class="">Student Information</h2>
+            <button class="">X</button>
+        </div>
+
+        <form action="" method="post">
+            <div class="group">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="group">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <div class="group">
+                <label for="phone">Phone</label>
+                <input type="text" name="phone" id="phone" placeholder="Enter your phone number">
+            </div>
+
+            <div class="group">
+                <button type="submit" id="submitButton" class="btn btn-primary">Register</button>
+            </div>
+        </form>
     </div>
 </body>
-<script src="./js/main.js"></script>
+<!-- <script src="./js/main.js"></script> -->
+<script src="./js/dom.js"></script>
 
 </html>
