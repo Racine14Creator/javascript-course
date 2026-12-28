@@ -31,3 +31,17 @@ if (age >= 18) {
 } else {
     console.log("You are a child.");
 }
+
+
+// Event Listener
+const btn = document.getElementById("button");
+
+btn.addEventListener("click", function () {
+    // alert("Button clicked!");
+
+    document.getElementById("demo").innerHTML = "The button was clicked!";
+
+    document.querySelector('h1').style.color = "red";
+
+    document.getElementById("div").style.display = "block";
+});
