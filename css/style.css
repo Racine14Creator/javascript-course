@@ -71,3 +71,52 @@ body {
     background: #03459b;
     color: #fff;
 }
+
+.nav {
+    position: relative;
+    width: 100%;
+    background-color: #000;
+    color: #000;
+}
+
+.navbar {
+    height: 80px;
+    max-width: 1000px;
+    padding: 0 20px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    a.logo {
+        color: #fff;
+        font-size: 20px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 10px;
+
+        li {
+            position: relative;
+
+            a {
+                color: #fff;
+                text-decoration: none;
+                padding: 15px 35px;
+                border-radius: 4px;
+
+                &:hover {
+                    background-color: #03459b;
+                }
+
+                &.active {
+                    background-color: #03459b;
+                }
+            }
+        }
+    }
+}

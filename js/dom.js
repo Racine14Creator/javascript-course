@@ -36,4 +36,4 @@ submitBtn.addEventListener("click", function (event) {
     handleValidation(nameInput, emailInput, phoneInput);
 });
 
-alert("Testing!");
+// alert("Testing!");
